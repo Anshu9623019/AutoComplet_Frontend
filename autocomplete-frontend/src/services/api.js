@@ -1,6 +1,7 @@
 import axios from 'axios'
 
-// Change this to your deployed backend URL in production
+// Local dev  → VITE_API_URL is not set → uses Vite proxy → hits localhost:8081
+// Production → VITE_API_URL=https://your-backend.com/api/v1 (set in Vercel dashboard)
 const BASE_URL = import.meta.env.VITE_API_URL || '/api/v1'
 
 const api = axios.create({
