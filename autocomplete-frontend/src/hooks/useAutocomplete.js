@@ -109,6 +109,14 @@ export function useAutocomplete() {
     setActiveIndex(-1)
     recordSelection(query, word)
 
+
+  const select = useCallback((word) => {
+      setQuery(word)
+      setIsOpen(false)
+      recordSelection(query, word, latency)  // ← pass real latency
+      addToHistory(word)
+    }, [query, latency])  
+
     // Update history
     setHistory(prev => {
       const next = [word, ...prev.filter(w => w !== word)].slice(0, 8)
@@ -145,6 +153,9 @@ export function useAutocomplete() {
   const avgLatency = stats.totalSearches > 0
     ? Math.round(stats.totalLatency / stats.totalSearches)
     : null
+
+
+
 
   return {
     query, setQuery,

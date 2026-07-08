@@ -171,3 +171,48 @@
   opacity: 1;
   transform: translateX(3px);
 }
+
+.trendBadge {
+  font-size: 9px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: rgba(79,255,176,0.1);
+  color: var(--green);
+  border: 1px solid rgba(79,255,176,0.2);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.aiBadge {
+  font-size: 9px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: rgba(169,143,250,0.1);
+  color: #a89ffa;
+  border: 1px solid rgba(169,143,250,0.2);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.fuzzyBadge {
+  font-size: 9px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: rgba(255,210,79,0.1);
+  color: var(--yellow);
+  border: 1px solid rgba(255,210,79,0.2);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+
+.semanticBadge {
+  font-size: 9px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: rgba(79,159,255,0.1);
+  color: var(--blue);
+  border: 1px solid rgba(79,159,255,0.2);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
